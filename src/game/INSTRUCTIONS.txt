@@ -1,0 +1,149 @@
+================================================================================
+                    TREASURE HUNTER - GAME OVERVIEW
+================================================================================
+
+Treasure Hunter is a mobile-first endless runner where players navigate through 
+ancient ruins, collecting coins, gems, and power-ups while avoiding falling 
+into lava.
+
+GAME FEATURES:
+  * 4 unique environments with parallax backgrounds
+  * Collectible coins, gems, and power-ups
+  * 3-life system with continue/restart options
+  * Double-jump mechanics
+  * Power-ups: Wings (flying), Magnet, Shield
+  * Touch controls optimized for mobile
+  * Sound effects for immersive gameplay
+
+================================================================================
+                           FILES INCLUDED
+================================================================================
+
+MAIN GAME FILE:
+  - TreasureHunterGame.tsx  -->  Place in: src/game/
+
+MODIFIED FILE:
+  - index.tsx               -->  Place in: src/views/home/
+
+ASSET FILES (Download separately):
+  Asset zip file: https://drive.google.com/file/d/1B2bBzH23qA8wpnC2N4Wb0L6YOLachyWC/view?usp=sharing
+
+  Extract and place the "treasure_hunter_assets" folder in: public/
+
+  Images (public/treasure_hunter_assets/images/):
+    - treasure_hunter_idle.png         (Character idle sprite)
+    - treasure_hunter_run.png          (Character running animation)
+    - treasure_hunter_jump.png         (Character jumping sprite)
+    - treasure_hunter_fall.png         (Character falling sprite)
+    - treasure_hunter_fly.png          (Character flying sprite)
+    - jungle_ruins_parallax_background_16bit.png
+    - floating_sky_ruins_parallax_background_16bit.png
+    - underground_cave_temple_background_16bit.png
+    - ancient_temple_ruins_inside_cave_16bit.png
+
+  Sounds (public/treasure_hunter_assets/sounds/):
+    - jump_up.mp3          (Jump sound effect)
+    - collect_coin.mp3     (Coin collection sound)
+    - collect_gem.mp3      (Gem collection sound)
+    - collect_heart.mp3    (Heart/life collection sound)
+    - bonus_life.mp3       (Power-up collection sound)
+    - fall_void.mp3        (Falling into lava sound)
+    - game_over.mp3        (Game over sound)
+
+================================================================================
+                         SETUP INSTRUCTIONS
+================================================================================
+
+STEP 1: Copy the game file
+         Place TreasureHunterGame.tsx in src/game/ folder
+
+STEP 2: Copy the assets
+         Download from: https://drive.google.com/file/d/1B2bBzH23qA8wpnC2N4Wb0L6YOLachyWC/view?usp=sharing
+         Extract and place the treasure_hunter_assets folder in public/
+         
+         Final structure:
+         public/
+         └── treasure_hunter_assets/
+             ├── images/
+             │   ├── treasure_hunter_idle.png
+             │   ├── treasure_hunter_run.png
+             │   ├── treasure_hunter_jump.png
+             │   ├── treasure_hunter_fall.png
+             │   ├── treasure_hunter_fly.png
+             │   ├── jungle_ruins_parallax_background_16bit.png
+             │   ├── floating_sky_ruins_parallax_background_16bit.png
+             │   ├── underground_cave_temple_background_16bit.png
+             │   └── ancient_temple_ruins_inside_cave_16bit.png
+             └── sounds/
+                 ├── jump_up.mp3
+                 ├── collect_coin.mp3
+                 ├── collect_gem.mp3
+                 ├── collect_heart.mp3
+                 ├── bonus_life.mp3
+                 ├── fall_void.mp3
+                 └── game_over.mp3
+
+STEP 3: Replace src/views/home/index.tsx with the included index.tsx file
+
+STEP 4: Run the project
+         npm install
+         npm run dev
+
+================================================================================
+                           HOW TO PLAY
+================================================================================
+
+CONTROLS:
+  Mobile:   Swipe UP to jump, Swipe DOWN to drop
+  Desktop:  Arrow UP / Space to jump, Arrow DOWN to drop
+
+GAMEPLAY:
+  1. Select one of 4 environments from the menu
+  2. Run and jump across platforms
+  3. Collect coins (+10pts), gems (+50pts), and power-ups
+  4. Avoid falling into the lava below
+  5. You have 3 lives - when you die, choose Continue, Restart, or Menu
+  6. Game over when all lives are lost
+
+POWER-UPS:
+  Wings   - Fly freely for a limited time
+  Magnet  - Attract nearby collectibles
+  Shield  - Survive one fall into lava
+  Heart   - Extra life (max 5)
+
+================================================================================
+                            FEATURES
+================================================================================
+
+  [x] Mobile-responsive design (fits phone frame)
+  [x] Touch controls with swipe gestures
+  [x] 4 unique themed environments with background images
+  [x] Sound effects for all actions
+  [x] Lives system with Continue/Restart/Menu options
+  [x] Power-up system (Wings, Magnet, Shield)
+  [x] Double-jump mechanics
+  [x] Score tracking (coins, gems, distance)
+  [x] Smooth animations and physics
+
+================================================================================
+                           BUILT WITH
+================================================================================
+
+  - React + TypeScript
+  - Tailwind CSS for styling
+  - Next.js framework
+  - AI-Assisted Development (GitHub Copilot)
+
+================================================================================
+                             LINKS
+================================================================================
+
+  Video Demo:
+  https://drive.google.com/file/d/1gEO0FPUKzN0BQePrF_OFEwoJtwmK1K-A/view?usp=sharing
+
+  Asset Files:
+  https://drive.google.com/file/d/1B2bBzH23qA8wpnC2N4Wb0L6YOLachyWC/view?usp=sharing
+
+================================================================================
+          Made for Scrolly x Superteam UK No-Code Game Jam
+================================================================================
